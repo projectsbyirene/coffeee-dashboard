@@ -17,7 +17,7 @@ And so, with the help of Mo Chen's YouTube tutorial, I attempted to create my ve
 
 ---
 
-<img src="assets/magnifying_glass.png" width="45" align="left">
+<img src="assets/Magnifying_glass.png" width="45" align="left">
 
 ### BEHIND THE BUILD
 
