@@ -19,16 +19,20 @@ And so, with the help of Mo Chen's YouTube tutorial, I attempted to create my ve
 
 <h3><img src="assets/Magnifying_glass.png" width="35" align="middle"> &nbsp; BEHIND THE BUILD</h3>
 
-The original dataset was separated into three tables containing orders, customers and product information.
+The original dataset contained 1,000 order records across three worksheets: orders, customers and products.
 
-Following the tutorial, I used Excel to bring this information together and turn it into something easier to explore.
+The first challenge was bringing information from these separate worksheets into a single dataset that could be used for analysis.
 
-| Skill | Application |
+| Excel Technique | Application |
 | --- | --- |
-| XLOOKUP and INDEX MATCH | Retrieving information from different tables |
-| Nested IF formulas | Making product information easier to understand |
-| PivotTables | Summarising sales data |
-| Slicers and timelines | Making the dashboard interactive |
+| `XLOOKUP` | Retrieve customer information using customer IDs |
+| `INDEX MATCH` | Retrieve product information using product IDs |
+| `IF` statements | Handle missing values and convert abbreviated product labels |
+| Calculated columns | Calculate sales using quantity and unit price |
+| PivotTables | Aggregate sales by date, country and customer |
+| Report connections | Connect slicers to multiple PivotTables |
+
+Lookup formulas were particularly important because not all the information needed for analysis was available in the orders worksheet.
 
 ---
 
