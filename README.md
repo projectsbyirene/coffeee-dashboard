@@ -17,9 +17,7 @@ And so, with the help of Mo Chen's YouTube tutorial, I attempted to create my ve
 
 ---
 
-<img src="assets/Magnifying_glass.png" width="45" align="left">
-
-### BEHIND THE BUILD
+<h3><img src="assets/Magnifying_glass.png" width="35" align="middle"> &nbsp; BEHIND THE BUILD</h3>
 
 The original dataset was separated into three tables containing orders, customers and product information.
 
@@ -34,35 +32,22 @@ Following the tutorial, I used Excel to bring this information together and turn
 
 ---
 
-<img src="assets/data_analysis.png" width="45" align="left">
+<h3><img src="assets/data_analysis.png" width="40" align="middle"> &nbsp; THE DASHBOARD</h3>
 
-### THE DASHBOARD
+<br>
 
 <p align="center">
-<a href="assets/dashboard1.JPG">
-<img src="assets/dashboard1.JPG" width="650" alt="Coffee Sales Dashboard">
-</a>
+<img src="assets/dashboard1.JPG" width="650">
 </p>
 
-The dashboard displays:
+
+The dashboard shows:
 
 - Coffee sales over time across four coffee types.
 - Sales by country.
 - The five highest-spending customers.
 
 The timeline and slicers allow the information to be filtered by date, roast type, package size and loyalty card status.
-
-<details>
-<summary><b>Additional screenshot</b></summary>
-
-<p align="center">
-<img src="assets/dashboard2.JPG" width="550">
-</p>
-
-</details>
-
-<details>
-<summary><b>How to use</b></summary>
 
 1. Download [coffeeOrdersData.xlsx](coffeeOrdersData.xlsx).
 2. Open the workbook in Excel.
@@ -72,9 +57,7 @@ The timeline and slicers allow the information to be filtered by date, roast typ
 
 ---
 
-<img src="assets/notepad_and_pencil.png" width="45" align="left">
-
-### LOOKING BACK
+<h3><img src="assets/notepad_and_pencil.png" width="35" align="middle"> &nbsp; LOOKING BACK</h3>
 
 It took me considerably longer than expected to complete this dashboard, and I was genuinely surprised that I managed it.
 
