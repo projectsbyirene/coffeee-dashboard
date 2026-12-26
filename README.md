@@ -9,9 +9,9 @@
 
 ### THE STORY
 
-Around 2023, after a difficult first year of my engineering degree, I started looking into alternative career paths.
+Around 2023, after a difficult first year of my engineering degree, with my confidence crushed, I started looking into alternative career paths (I was a tad dramatic). 
 
-The idea of working remotely from anywhere in the world and getting paid to analyse data was admittedly what caught my attention. But what started as a fairly superficial interest gradually turned into a genuine interest in data analysis.
+The idea of working remotely from anywhere in the world and getting paid to analyse data was admittedly what caught my attention. But what started as a superficial interest gradually turned into a genuine interest in data analysis.
 
 And so, with the help of Mo Chen's YouTube tutorial, I attempted to create my very first Excel dashboard.
 
@@ -29,10 +29,10 @@ The first challenge was bringing information from these separate worksheets into
 | `INDEX MATCH` | Retrieve product information using product IDs |
 | `IF` statements | Handle missing values and convert abbreviated product labels |
 | Calculated columns | Calculate sales using quantity and unit price |
-| PivotTables | Aggregate sales by date, country and customer |
+| PivotTables | Summarise sales by date, country and customer |
 | Report connections | Connect slicers to multiple PivotTables |
 
-Lookup formulas were particularly important because not all the information needed for analysis was available in the orders worksheet.
+Lookup formulas were quite important because not all the information needed for analysis was available in the orders worksheet.
 
 ---
 
@@ -51,7 +51,7 @@ The dashboard shows:
 - Sales by country.
 - The five highest-spending customers.
 
-The timeline and slicers allow the information to be filtered by date, roast type, package size and loyalty card status.
+The timeline and slicers let the information to be filtered by date, roast type, package size and loyalty card status.
 
 1. Download [coffeeOrdersData.xlsx](coffeeOrdersData.xlsx).
 2. Open the workbook in Excel.
@@ -63,14 +63,12 @@ The timeline and slicers allow the information to be filtered by date, roast typ
 
 <h3><img src="assets/notepad_and_pencil.png" width="35" align="middle"> &nbsp; LOOKING BACK</h3>
 
-It took me considerably longer than expected to complete this dashboard, and I was genuinely surprised that I managed it.
+It took me much longer than expected to complete this dashboard, and I was genuinely surprised that I was able to complete it.
 
-Although I had fun building it, I don't think I understood as much as I would have liked. I could follow the instructions, but I couldn't necessarily explain why I was doing everything.
+Although I had fun building it, I don't think I understood as much as I wanted to. I could follow the instructions, but I couldn't explain why I was doing every single thing.
 
-Nevertheless, it introduced me to what was possible with Excel and gave me something to build on.
+Nevertheless, it introduced me to what was possible with Excel and gave me something to build on. And looking back on it now I think it gave me a really good foundation for creating dashboards. 
 
-**Built with:** Microsoft Excel
+Built with: Microsoft Excel
 
-**Project type:** Tutorial-based learning project
-
-**Credit:** Mo Chen — [The ONLY EXCEL PORTFOLIO PROJECT YOU NEED](https://www.youtube.com/watch?v=m13o5aqeCbM).
+Credit: Mo Chen — [The ONLY EXCEL PORTFOLIO PROJECT YOU NEED](https://www.youtube.com/watch?v=m13o5aqeCbM).
